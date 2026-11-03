@@ -16,62 +16,41 @@ const recentArticles = allPosts
   })
   .slice(0, 3);
 
-const leadResult = {
-  value: '+40%',
-  label: 'MQLs',
-  body: 'Monthly from organic, while growing organic traffic from 80k to 100k+ over 9 months.',
-};
-
-const results = [
-  {
-    title: '+300% organic traffic',
-    body: 'To a B2B SaaS in 12 months through content strategy and product-led SEO.',
-  },
-  {
-    title: '€250k annual contract',
-    body: 'Self attributed to a specific article from a global luxury fashion brand.',
-  },
-  {
-    title: '600,000 pages',
-    body: 'Delivered in React, leading engineering, 95% indexed in Google.',
-  },
-];
-
 const services = [
   {
-    title: 'Research and planning',
-    body: 'I study your buyers, competitors and existing performance. This includes customer reviews, sales material and CRM data, alongside search data and a technical audit. I use the findings to decide what needs attention. We agree the priorities, how to measure progress and what your team can realistically deliver.',
+    title: 'Know where to focus',
+    body: 'Put your SEO budget towards work with a clear commercial purpose. Your strategy draws on buyer research, competitor analysis and existing performance. You get a prioritised plan with clear responsibilities and measures of success.',
   },
   {
-    title: 'AI search visibility and digital PR',
-    body: 'I test how often AI search recommends your company and your competitors, using questions drawn from buyer language. I examine the sentiment and sources behind those answers. The work can include changes to your website, review profiles and structured data, alongside digital PR, link building and Reddit campaigns.',
+    title: 'Improve your AI search visibility',
+    body: 'Find out whether AI search recommends your business, which competitors appear and which sources influence the answers. Tests use questions drawn from buyer research. The findings guide work on your content, review profiles and publisher coverage.',
   },
   {
-    title: 'Content strategy and writing',
-    body: "I plan and write content around the questions buyers ask when choosing software. This includes product, use case and comparison pages. I also edit your team's drafts and update, combine or remove older content. When I use AI for drafting, the process includes checks against source material and editorial review.",
+    title: 'Answer your buyers’ questions',
+    body: 'Get product, use-case and comparison content for people researching software like yours. Existing pages are reviewed for accuracy, usefulness and conversion opportunities. Your team can also get content briefs, editing and guidance on what to update or remove.',
   },
   {
-    title: 'Technical SEO and site development',
-    body: 'I investigate problems with crawling, rendering, indexing and internal links. I also handle SEO requirements for migrations and international sites. For programmatic sites, I plan page templates, URLs and linking rules. I write requirements for developers, check their implementation and monitor the site after launch.',
+    title: 'Fix technical SEO problems',
+    body: 'Resolve problems with crawling, rendering, indexing and internal links. Get support with site migrations, international SEO and programmatic page structures. Your developers receive clear requirements, and the finished work is checked.',
   },
   {
-    title: 'Conversion and reporting',
-    body: 'I review landing pages, comparison tables and enquiry forms to see where visitors drop out. I use analytics, user recordings and CRM data to propose and test changes. Reporting covers leads, sales opportunities and search performance. I explain where attribution is incomplete and what we can reasonably conclude.',
+    title: 'Turn more visits into enquiries',
+    body: 'Find where potential customers drop out and what to test next. Landing pages, comparison tables and forms are reviewed using analytics, user recordings and CRM data. Measure progress through enquiries, sales opportunities and revenue where attribution is available.',
   },
 ];
 
 const engagements = [
   {
     title: 'Ongoing SEO and GEO',
-    body: 'A monthly retainer for ongoing strategy and delivery. We agree the scope around your priorities and the people you already have. I can lead the work or support your existing team.',
+    body: 'For businesses that need continued strategy and delivery. Your monthly scope reflects your priorities and the people you already have. I can lead the work or support your existing team.',
   },
   {
     title: 'AI search visibility review',
-    body: 'A project to measure your visibility across the main AI search engines and compare it with competitors. You receive the findings, the sources behind the answers and a prioritised plan. This can stand alone or form the opening stage of a retainer.',
+    body: 'For teams that need to understand their current visibility and decide what to do next. You receive a competitor comparison, evidence from AI answers and their sources, and a prioritised action plan.',
   },
   {
-    title: 'Content and programmatic projects',
-    body: 'I plan content production processes and programmatic sites. The scope can include page structure, editorial guidance, AI-assisted drafting and quality checks. I can arrange engineering support if needed, with continued support after launch agreed as part of the project.',
+    title: 'Content and programmatic SEO projects',
+    body: 'For a defined content programme or a site built at scale. Agree the research, page structure, production process and editorial checks before work begins. Development requirements and support after launch are included in the agreed scope where needed.',
   },
 ];
 ---
@@ -85,42 +64,34 @@ const engagements = [
   <main>
     <Hero />
 
-    <!-- Selected results -->
-    <section id="work" aria-labelledby="work-heading" class="bg-secondary scroll-mt-4">
+    <!-- Experience -->
+    <section id="experience" aria-labelledby="experience-heading" class="bg-secondary scroll-mt-4">
       <div class="container py-14 md:py-20">
         <div class="grid lg:grid-cols-12 gap-x-12 gap-y-8">
           <div class="lg:col-span-4">
-            <h2 id="work-heading">Selected results</h2>
+            <h2 id="experience-heading">Experienced support, from strategy to delivery</h2>
           </div>
-
           <div class="lg:col-span-8">
-            <div class="border-t-2 border-foreground pt-6">
-              <h3 class="text-[3.5rem] md:text-[4.5rem] leading-none font-semibold tracking-[-0.03em] text-primary">
-                {leadResult.value}
-                <span class="text-[2rem] md:text-[2.5rem] tracking-[-0.02em] text-foreground">{leadResult.label}</span>
-              </h3>
-              <p class="mt-4 text-xl md:text-2xl leading-snug font-medium text-foreground max-w-[38ch]">{leadResult.body}</p>
-            </div>
-
-            <div class="mt-10">
-              {results.map((result) => (
-                <div class="grid sm:grid-cols-[14rem_1fr] gap-x-6 gap-y-1.5 border-t border-border py-5">
-                  <h3 class="text-xl sm:text-[1.375rem] leading-snug font-semibold tracking-[-0.02em]">{result.title}</h3>
-                  <p class="text-muted-foreground leading-relaxed sm:pt-0.5">{result.body}</p>
-                </div>
-              ))}
-            </div>
+            <p class="text-xl md:text-[1.375rem] leading-snug text-foreground max-w-[52ch]">
+              I’m Joe Robinson, an SEO and growth consultant with 13 years of experience.
+            </p>
+            <p class="mt-6 text-muted-foreground leading-relaxed max-w-[66ch]">
+              I’ve led SEO and content teams, worked with product and engineering, and managed strategy, recruitment and day-to-day delivery. My work covers technical SEO, content, AI search research and conversion improvement.
+            </p>
+            <p class="mt-4 text-muted-foreground leading-relaxed max-w-[66ch]">
+              You work directly with me throughout the project.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- What I do -->
-    <section aria-labelledby="scope-heading">
+    <!-- Where you need support -->
+    <section id="services" aria-labelledby="services-heading" class="scroll-mt-4">
       <div class="container py-14 md:py-20">
         <div class="grid lg:grid-cols-12 gap-x-12 gap-y-8">
           <div class="lg:col-span-4">
-            <h2 id="scope-heading" class="lg:sticky lg:top-8">What I do</h2>
+            <h2 id="services-heading" class="lg:sticky lg:top-8">Where you need support</h2>
           </div>
           <div class="lg:col-span-8">
             {services.map((item) => (
@@ -134,24 +105,24 @@ const engagements = [
       </div>
     </section>
 
-    <!-- How I work -->
+    <!-- How the work gets done -->
     <section aria-labelledby="how-heading" class="bg-secondary">
       <div class="container py-14 md:py-20">
-        <h2 id="how-heading">How I work</h2>
+        <h2 id="how-heading">How the work gets done</h2>
         <p class="mt-6 text-xl md:text-[1.375rem] leading-snug text-foreground max-w-[52ch]">
-          I work directly with your marketing, product and engineering teams, using your tools and planning schedule. I do much of the research, writing and technical work myself, including changes in your CMS.
+          Your plan reflects your budget, available team and sales goals. We agree what needs doing first, who is responsible and how to measure progress.
         </p>
         <div class="mt-8 grid md:grid-cols-2 gap-x-12 gap-y-4 text-muted-foreground leading-relaxed">
-          <p>When developers are needed, I write the requirements and check the finished work. I follow up on problems until they are resolved.</p>
-          <p>I've hired and led content, link-building and project teams, and improved SEO delivery at an agency of around 30 people. I can help your team with processes and editorial standards as well as the work itself. You'll get regular updates on progress, problems and changes to the plan.</p>
+          <p>I carry out research, writing and CMS changes, and work with your developers on technical implementation. If you need team leadership, I can manage priorities, review work and coach the people responsible.</p>
+          <p>You receive regular updates on completed work, results and decisions that need your input.</p>
         </div>
       </div>
     </section>
 
     <!-- Working together -->
-    <section id="services" aria-labelledby="services-heading" class="scroll-mt-4">
+    <section id="working-together" aria-labelledby="working-together-heading" class="scroll-mt-4">
       <div class="container py-14 md:py-20">
-        <h2 id="services-heading">Working together</h2>
+        <h2 id="working-together-heading">Working together</h2>
         <div class="mt-8">
           {engagements.map((item) => (
             <div class="grid lg:grid-cols-12 gap-x-12 gap-y-2 border-t border-border py-7">
@@ -160,16 +131,25 @@ const engagements = [
             </div>
           ))}
         </div>
+        <div class="border-t border-border pt-8">
+          <a href="/contact" class="btn">
+            Discuss what you need
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- Writing -->
     <section aria-labelledby="writing-heading" class="border-t border-border">
       <div class="container py-14 md:py-20">
-        <div class="flex flex-wrap items-baseline justify-between gap-4 mb-6">
-          <h2 id="writing-heading">Recent writing</h2>
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+          <div>
+            <h2 id="writing-heading">Practical advice on search and growth</h2>
+            <p class="mt-3 text-muted-foreground leading-relaxed max-w-[60ch]">Ideas you can use to plan SEO work, measure AI visibility and improve how your team delivers.</p>
+          </div>
           <a href="/blog" class="link-accent text-[15px]">
-            All articles
+            Read the articles
             <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -188,11 +168,12 @@ const engagements = [
     </section>
 
     <CTABlock
-      heading="Let's talk"
-      text="Tell me what you're working on and where you need help with SEO or AI search."
-      linkText="Get in touch"
+      heading="What would you like search to do for your business?"
+      text="Send your website and a brief outline of what you want to improve. I usually reply within 24 hours to discuss whether I can help."
+      linkText="Send an enquiry"
       linkTo="/contact"
       showLinkedIn={false}
+      showEmailLabel={false}
     />
   </main>
 

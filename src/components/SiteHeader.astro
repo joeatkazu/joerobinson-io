@@ -2,8 +2,9 @@
 const currentPath = Astro.url.pathname;
 
 const navLinks = [
-  { label: 'Work', path: '/#work' },
   { label: 'Services', path: '/#services' },
+  { label: 'Experience', path: '/#experience' },
+  { label: 'Working together', path: '/#working-together' },
   { label: 'Writing', path: '/blog' },
   { label: 'Contact', path: '/contact' },
 ];
@@ -19,7 +20,7 @@ function isActive(linkPath: string): boolean {
     <a href="/" class="text-[17px] font-semibold tracking-[-0.01em] text-foreground hover:text-primary transition-colors">
       Joe Robinson
     </a>
-    <nav aria-label="Main" class="flex items-center gap-5 sm:gap-7 text-[15px]">
+    <nav aria-label="Main" class="flex flex-wrap items-center gap-x-5 gap-y-1 sm:gap-x-7 text-[15px]">
       {navLinks.map((link) => (
         <a
           href={link.path}

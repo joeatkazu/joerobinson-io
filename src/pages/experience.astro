@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import CTABlock from '../components/CTABlock.astro';
+import { Content, frontmatter } from '../data/experience.md';
+---
+
+<BaseLayout
+  title="Experience | Joe Robinson"
+  description="14 years in SEO across agency, in-house and founder roles: technical SEO, content strategy, programmatic systems, digital PR and AI search visibility."
+>
+  <SiteHeader />
+
+  <main>
+    <section class="border-t border-border">
+      <div class="container">
+        <div class="pt-12 md:pt-16">
+          <h1>{frontmatter.title}</h1>
+        </div>
+      </div>
+    </section>
+
+    <article>
+      <div class="container">
+        <div class="prose pt-8 pb-16 md:pb-20">
+          <Content />
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <CTABlock />
+  <SiteFooter />
+</BaseLayout>

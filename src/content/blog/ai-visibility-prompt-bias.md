@@ -1,5 +1,5 @@
 ---
-title: "Don’t build your AI search strategy around an imaginary buyer"
+title: "How to build prompt tracking from real user language"
 description: "AI visibility prompts shape what teams work on. A small hosting test shows how assumptions about buyers can become a misguided strategy."
 author: "Joe Robinson"
 publishedDate: "2026-10-17"

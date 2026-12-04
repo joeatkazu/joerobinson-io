@@ -1,0 +1,77 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import CTABlock from '../components/CTABlock.astro';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  data: CollectionEntry<'case-studies'>['data'];
+}
+
+const { data } = Astro.props;
+const metric = data.headlineMetric;
+const details = [
+  { label: 'Client', value: data.client },
+  { label: 'Role', value: data.role },
+  { label: 'Period', value: data.period },
+];
+---
+
+<BaseLayout title={`${data.title} | Case study | Joe Robinson`} description={data.description}>
+  <SiteHeader />
+
+  <header>
+    <div class="container">
+      <div class="sheet sheet-top py-14 md:py-20">
+        {data.draft && (
+          <p class="label inline-block bg-secondary px-3 py-1 mb-6 text-muted-foreground">Draft: not built for production</p>
+        )}
+        <span class="eyebrow">Case study</span>
+        <div class="case-hero mt-5">
+          <div>
+            <h1 class="max-w-[22ch]">{data.title}</h1>
+            <p class="mt-6 text-lg text-muted-foreground max-w-[60ch]">{data.description}</p>
+            <dl class="case-details mt-8">
+              {details.map((d) => (
+                <div>
+                  <dt class="label text-muted-foreground">{d.label}</dt>
+                  <dd>{d.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          {metric && (
+            <aside class="case-metric" aria-label="Headline result">
+              <p class="case-metric-value">{metric.value}</p>
+              <p class="case-metric-label">{metric.label}</p>
+              {(metric.baseline || metric.endpoint) && (
+                <p class="case-metric-range">
+                  {metric.baseline} → {metric.endpoint}
+                </p>
+              )}
+              {metric.period && <p class="label text-muted-foreground mt-3">{metric.period}</p>}
+            </aside>
+          )}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <article>
+    <div class="container">
+      <div class="sheet">
+        <div class="prose case-prose">
+          <slot />
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <CTABlock
+    heading={data.cta?.text ?? 'Discuss your SEO project'}
+    text="If you need someone to own organic and AI search at your B2B SaaS company, start a conversation."
+    linkTo={data.cta?.href ?? '/contact'}
+  />
+  <SiteFooter />
+</BaseLayout>
